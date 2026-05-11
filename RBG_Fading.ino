@@ -16,9 +16,6 @@ void setup() {
 
 void loop() {
   // put your main code here, to run repeatedly:
-  analogWrite(gPin,on);
-  delay(1000);
-  analogWrite(gPin,off);
 
   greenFadeOn();  //green
   
